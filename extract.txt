@@ -1,0 +1,5 @@
+1. Open the chart through the assignment page.
+2. Select each date-range group.
+3. Click each date button and read the exact digits below the chart.
+4. Record each value as a whole-dollar integer in report.json.
+5. Copy the assignment ID displayed above the chart and verify all 12 entries.
